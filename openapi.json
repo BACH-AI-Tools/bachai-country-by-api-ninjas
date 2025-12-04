@@ -1,0 +1,257 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Country By Api Ninjas",
+    "version": "1.0.0",
+    "description": "RapidAPI: apininjas/country-by-api-ninjas"
+  },
+  "servers": [
+    {
+      "url": "https://country-by-api-ninjas.p.rapidapi.com"
+    }
+  ],
+  "paths": {
+    "/v1/country": {
+      "get": {
+        "summary": "/v1/country",
+        "description": "API Ninjas Country API endpoint.",
+        "operationId": "/v1/country",
+        "parameters": [
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Plain English name, 2-letter ISO-3166 alpha-2, or 3-letter ISO-3166 alpha-3 code of country.",
+            "schema": {
+              "type": "string",
+              "default": null,
+              "enum": null
+            }
+          },
+          {
+            "name": "currency",
+            "in": "query",
+            "required": false,
+            "description": "3-letter currency code of country (e.g. USD).",
+            "schema": {
+              "type": "string",
+              "default": null,
+              "enum": null
+            }
+          },
+          {
+            "name": "min_gdp",
+            "in": "query",
+            "required": false,
+            "description": "Minimum gross domestic product (GDP) of country, in US Dollars.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "max_gdp",
+            "in": "query",
+            "required": false,
+            "description": "Maximum gross domestic product (GDP) of country, in US Dollars.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "min_population",
+            "in": "query",
+            "required": false,
+            "description": "Minimum population of country.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "max_population",
+            "in": "query",
+            "required": false,
+            "description": "Maximum population of country.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "min_area",
+            "in": "query",
+            "required": false,
+            "description": "Minimum surface area of country in km2.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "max_area",
+            "in": "query",
+            "required": false,
+            "description": "Maximum surface area of country in km2.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "min_unemployment",
+            "in": "query",
+            "required": false,
+            "description": "Minimum unemployment rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "max_unemployment",
+            "in": "query",
+            "required": false,
+            "description": "Maximum unemployment rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "min_gdp_growth",
+            "in": "query",
+            "required": false,
+            "description": "Minimum GDP growth rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "max_gdp_growth",
+            "in": "query",
+            "required": false,
+            "description": "Maximum GDP growth rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "min_infant_mortality",
+            "in": "query",
+            "required": false,
+            "description": "Minimum infant mortality rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "max_infant_mortality",
+            "in": "query",
+            "required": false,
+            "description": "Maximum infant mortality rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "min_fertility",
+            "in": "query",
+            "required": false,
+            "description": "Minimum fertility rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "max_fertility",
+            "in": "query",
+            "required": false,
+            "description": "Maximum fertility rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "min_urban_pop_rate",
+            "in": "query",
+            "required": false,
+            "description": "Minimum urban population rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "max_urban_pop_rate",
+            "in": "query",
+            "required": false,
+            "description": "Maximum urban population rate in %.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "How many results to return. Must be between 1 and 30. Default is 5.",
+            "schema": {
+              "type": "number",
+              "default": "0",
+              "enum": null
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "ApiAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-RapidAPI-Key"
+      }
+    }
+  },
+  "security": [
+    {
+      "ApiAuth": []
+    }
+  ]
+}
